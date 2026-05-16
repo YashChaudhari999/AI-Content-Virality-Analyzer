@@ -1,0 +1,4 @@
+/* Upload-scoped styles are minimal — Tailwind utilities handle everything */
+:host {
+  display: block;
+}
